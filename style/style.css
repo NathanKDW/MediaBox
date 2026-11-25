@@ -1,0 +1,103 @@
+.icone {
+	width: 24px;
+	height: 24px;
+	padding: 12px;
+	border-radius: 14px 4px 14px 4px;
+	background: linear-gradient(135deg, #8b0000, #3a0000);
+	border: 1px solid rgba(255, 51, 51, 0.4);
+	box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.2), 0 4px 10px rgba(180, 0, 0, 0.4);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-right: 12px;
+	vertical-align: middle;
+	transition: all 0.3s ease;
+}
+
+.icone:hover {
+	border-radius: 4px 14px 4px 14px;
+	border-color: #ff2020;
+	box-shadow: 0 0 15px rgba(255, 32, 32, 0.7);
+	transform: scale(1.05);
+}
+
+body {
+	background:radial-gradient(ellipse at top, rgba(120, 0, 0, 0.3), transparent 60%), linear-gradient(135deg, #080808, #1b0808, #080808);
+	background-attachment: fixed;
+}
+
+main {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+}
+
+h1 {
+	color: white;
+}
+
+article {
+	position: relative;
+	width: 320px;
+	padding: 30px;
+	border: 2px solid rgba(139, 0, 0, 0.6);
+	border-radius: 20px 6px 20px 6px; 
+	background: linear-gradient(145deg, #1f1f1f, #0d0d0d);
+	color: white;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+	transition: all 0.4s ease;
+	box-sizing: border-box;
+	position: relative;
+	overflow: hidden;
+	padding-bottom: 50px;
+}
+
+article::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 4px;
+	background: linear-gradient(90deg, #660000, #ff2020, #660000);
+}
+
+article h2 {
+	color: #ff3333;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	border-bottom: 1px solid #8b0000;
+	padding-bottom: 10px;
+}
+
+article p {
+	color: #dddddd;
+	line-height: 1.6;
+}
+
+article a {
+	padding: 6px 10px;
+	height: 24px;
+	background: linear-gradient(135deg, #8b0000, #3a0000);
+	color: white;
+	text-decoration: none;
+	border: 1px solid #ff3333;
+	border-radius: 4px;
+	cursor: pointer;
+	margin-right: 12px;	
+}
+
+article:hover {
+	border-color: #ff2020;
+	border-radius: 6px 20px 6px 20px; 
+	box-shadow: 0 0 25px rgba(255, 0, 0, 0.45), inset 0 0 10px rgba(255, 32, 32, 0.1);
+	transform: translateY(-6px);
+}
+
+footer {
+	position: absolute;
+	width: 100%;
+	bottom: 15px;
+	left: 0px;
+	text-align: center;
+}
